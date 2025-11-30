@@ -1,0 +1,80 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to right, #43cea2, #ff6ec4);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.96);
+  width: 360px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 16px rgba(0,0,0,0.3);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+label {
+  margin-top: 10px;
+  display: block;
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: linear-gradient(to right, #43cea2, #ff6ec4);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.stars {
+  display: flex;
+  justify-content: center;
+  direction: rtl;
+}
+
+.stars input { display: none; }
+
+.stars label {
+  font-size: 28px;
+  color: gray;
+  cursor: pointer;
+}
+
+.stars input:checked ~ label {
+  color: gold;
+}
+
+#status {
+  margin-top: 10px;
+  text-align: center;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Class Project Rating</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  (function() {
+    emailjs.init("F-LNPohxGIjWTivIu"); // Your public key
+  })();
+  </script>
+</head>
+<body>
+
+<div class="container">
+  <h2>9C Class Project Rating</h2>
+
+  <form id="ratingForm">
+
+    <label>Your Name</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+
+    <label>Rate the Project</label>
+    <div class="stars">
+      <input type="radio" name="rating" value="5" id="star5"><label for="star5">★</label>
+      <input type="radio" name="rating" value="4" id="star4"><label for="star4">★</label>
+      <input type="radio" name="rating" value="3" id="star3"><label for="star3">★</label>
+      <input type="radio" name="rating" value="2" id="star2"><label for="star2">★</label>
+      <input type="radio" name="rating" value="1" id="star1"><label for="star1">★</label>
+    </div>
+
+    <label>Comments</label>
+    <textarea id="comments" placeholder="Write your feedback..." required></textarea>
+
+    <button type="submit">Submit Feedback</button>
+    <p id="status"></p>
+
+  </form>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
